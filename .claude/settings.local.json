@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;\" + $env:PATH; cd \"c:\\\\Miow Ting\\\\03 Learning\\\\01 Claude Code\\\\tutorials\\\\expense-tracker\"; npx shadcn@latest init --defaults 2>&1)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;\" + $env:PATH; cd \"c:\\\\Miow Ting\\\\03 Learning\\\\01 Claude Code\\\\tutorials\\\\expense-tracker\"; npm run dev 2>&1)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;\" + $env:PATH; cd \"c:\\\\Miow Ting\\\\03 Learning\\\\01 Claude Code\\\\tutorials\\\\expense-tracker\"; npm install next@latest react@latest react-dom@latest @types/react@latest @types/react-dom@latest 2>&1)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;\" + $env:PATH; cd \"c:\\\\Miow Ting\\\\03 Learning\\\\01 Claude Code\\\\tutorials\\\\expense-tracker\"; node -e \"const p = require\\('./node_modules/next/package.json'\\); console.log\\('next:', p.version\\)\"; node -e \"const p = require\\('./node_modules/react/package.json'\\); console.log\\('react:', p.version\\)\")"
+    ]
+  }
+}
